@@ -17,7 +17,7 @@
     
     <!-- Progress Bar -->
     <g id="progress-bar">
-        <rect x="25" y="65" width="181" height="10" fill="#3572A5" rx="2"/><rect x="206" y="65" width="138" height="10" fill="#f1e05a" rx="2"/><rect x="344" y="65" width="52" height="10" fill="#58a6ff" rx="2"/><rect x="396" y="65" width="20" height="10" fill="#563d7c" rx="2"/><rect x="416" y="65" width="13" height="10" fill="#e34c26" rx="2"/>
+        <rect x="25" y="65" width="191" height="10" fill="#3572A5" rx="2"/><rect x="216" y="65" width="125" height="10" fill="#f1e05a" rx="2"/><rect x="341" y="65" width="41" height="10" fill="#58a6ff" rx="2"/><rect x="382" y="65" width="26" height="10" fill="#563d7c" rx="2"/><rect x="408" y="65" width="21" height="10" fill="#e34c26" rx="2"/>
     </g>
     
     <!-- Legend Grid -->
@@ -26,31 +26,31 @@
         <g transform="translate(25, 110)">
             <circle cx="5" cy="-4" r="4.5" fill="#3572A5"/>
             <text class="lang-name" x="16" y="0">Python</text>
-            <text class="lang-pct" x="16" y="16">44.3%</text>
+            <text class="lang-pct" x="16" y="16">46.6%</text>
         </g>
         
         <g transform="translate(160, 110)">
             <circle cx="5" cy="-4" r="4.5" fill="#f1e05a"/>
             <text class="lang-name" x="16" y="0">JavaScript</text>
-            <text class="lang-pct" x="16" y="16">33.8%</text>
+            <text class="lang-pct" x="16" y="16">30.5%</text>
         </g>
         
         <g transform="translate(295, 110)">
             <circle cx="5" cy="-4" r="4.5" fill="#58a6ff"/>
             <text class="lang-name" x="16" y="0">C</text>
-            <text class="lang-pct" x="16" y="16">12.8%</text>
+            <text class="lang-pct" x="16" y="16">10.1%</text>
         </g>
         
         <g transform="translate(25, 142)">
             <circle cx="5" cy="-4" r="4.5" fill="#563d7c"/>
             <text class="lang-name" x="16" y="0">CSS</text>
-            <text class="lang-pct" x="16" y="16">5.0%</text>
+            <text class="lang-pct" x="16" y="16">6.4%</text>
         </g>
         
         <g transform="translate(160, 142)">
             <circle cx="5" cy="-4" r="4.5" fill="#e34c26"/>
             <text class="lang-name" x="16" y="0">HTML</text>
-            <text class="lang-pct" x="16" y="16">3.4%</text>
+            <text class="lang-pct" x="16" y="16">5.2%</text>
         </g>
         
     </g>

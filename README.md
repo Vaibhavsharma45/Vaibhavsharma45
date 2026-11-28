@@ -92,6 +92,7 @@ Document Engines  │ ReportLab (Automated PDF) • python-pptx (Executive Prese
 ### 📦 Latest Repositories
 
 <!-- LATEST_REPOS:START -->
+- 📦 [**-Bujji**](https://github.com/Vaibhavsharma45/-Bujji) (`Python`) — AI & Engineering system. ★ `0`
 - 📦 [**csa_project-**](https://github.com/Vaibhavsharma45/csa_project-) (`C`) — AI & Engineering system. ★ `0`
 - 📦 [**Career_path**](https://github.com/Vaibhavsharma45/Career_path) (`JavaScript`) — Enterprise career recommendation platform fusing psychometrics with US DOL O*NET 31.0 taxonomy & 5 benchmarked ML models (FastAPI + React + Docker). ★ `0`
 - 📦 [**-Auto-Data-Analysis**](https://github.com/Vaibhavsharma45/-Auto-Data-Analysis) (`Python`) — AI-powered automated EDA & analytics platform. Ingests CSV/Excel to generate insights, charts, and executive PDF/PPT reports via Groq Llama 3.3 70B. ★ `0`
